@@ -1,4 +1,4 @@
-# ⚙️ Topic: Algorithms & Mechanisms
+# ⚙️ Mechanisms
 
 EP11 provides comprehensive hardware-accelerated support for industry-standard symmetric, asymmetric, and post-quantum cryptographic mechanisms.
 
