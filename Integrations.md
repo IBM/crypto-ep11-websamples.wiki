@@ -1,4 +1,4 @@
-# ☁️ Topic: Cloud & Enterprise HSM Integrations
+# ☁️ Cloud & Enterprise HSM Integrations
 
 EP11 applications can run across diverse on-premises, mainframe, and cloud environments with consistent API behavior and security guarantees.
 
@@ -21,5 +21,5 @@ EP11 applications can run across diverse on-premises, mainframe, and cloud envir
 ---
 
 ## 📖 Related Articles & Samples
-* [Topic: Architecture & Core Concepts](Topic-Architecture)
-* [Topic: Troubleshooting & FAQs](Topic-Troubleshooting)
+* [Topic: Architecture & Core Concepts](Architecture)
+* [Topic: Troubleshooting & FAQs](Troubleshooting)
