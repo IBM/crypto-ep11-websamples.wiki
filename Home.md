@@ -18,10 +18,10 @@ Welcome to the **Enterprise PKCS#11 (EP11) Developer Blog**!  Curated by the EP1
 
 ## 🏷️ Browse by Topic
 
-* **[Architecture & Concepts](Topic-Architecture)**: Stateless design, Control Points, Master Key hierarchy, Domain separation.
-* **[Algorithms & Mechanisms](Topic-Mechanisms)**: AES, ECDSA, RSA, HMAC, ML-DSA(formerly Dilithium), ML-KEM(formerly Kyber).
-* **[Cloud & Enterprise HSM Integration](Topic-Integrations)**: IBM CC, Linux on Z, PCIe CEX cards.
-* **[Troubleshooting & FAQs](Topic-Troubleshooting)**: Common `CKR_*` error codes, debugging sessions, and performance tuning.
+* **[Architecture & Concepts](Architecture)**: Stateless design, Control Points, Master Key hierarchy, Domain separation.
+* **[Algorithms & Mechanisms](Mechanisms)**: AES, ECDSA, RSA, HMAC, ML-DSA(formerly Dilithium), ML-KEM(formerly Kyber).
+* **[Cloud & Enterprise HSM Integration](Integrations)**: IBM CC, Linux on Z, PCIe CEX cards.
+* **[Troubleshooting & FAQs](Troubleshooting)**: Common `CKR_*` error codes, debugging sessions, and performance tuning.
 
 ---
 
