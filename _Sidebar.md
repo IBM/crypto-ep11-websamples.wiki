@@ -13,10 +13,10 @@
 ---
 
 ### 📂 Browse Topics
-* 🏛️ **[Architecture & Concepts](Topic-Architecture)**
-* ⚙️ **[Algorithms & Mechanisms](Topic-Mechanisms)**
-* ☁️ **[Cloud & HSM Integrations](Topic-Integrations)**
-* ❓ **[Troubleshooting & FAQs](Topic-Troubleshooting)**
+* 🏛️ **[Architecture & Concepts](Architecture)**
+* ⚙️ **[Algorithms & Mechanisms](Mechanisms)**
+* ☁️ **[Cloud & HSM Integrations](Integrations)**
+* ❓ **[Troubleshooting & FAQs](Troubleshooting)**
 
 ---
 
