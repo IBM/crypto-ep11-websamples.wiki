@@ -1,4 +1,4 @@
-# ❓ Topic: Troubleshooting & FAQs
+# ❓Troubleshooting & FAQs
 
 Welcome to the EP11 troubleshooting guide and knowledge base. When developing applications against the EP11 API, issues typically arise from configuration mismatches, missing attribute templates, invalid return codes, or permission/control point restrictions.
 
