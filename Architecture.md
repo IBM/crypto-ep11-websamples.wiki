@@ -1,4 +1,4 @@
-# 🏛️ Topic: Architecture & Core Concepts
+# 🏛️ Architecture & Core Concepts
 
 Enterprise PKCS#11 (EP11) is engineered specifically for secure coprocessors, cryptographic adapters, and cloud HSM environments. It adheres to PKCS#11 conventions while custom designing state and key management for high-security enterprise environments.
 
